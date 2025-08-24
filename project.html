@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="responsives.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">Akshara</a>
+            <ul class="nav-links">
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container projects-page">
+        <section id="todo-app" class="project-card">
+            <h2>To-Do List App</h2>
+            <div class="todo-input-group">
+                <input type="text" id="new-task-input" placeholder="Add a new task...">
+                <button id="add-task-btn" class="btn btn-secondary">Add</button>
+            </div>
+            <ul id="task-list"></ul>
+        </section>
+
+        <section id="product-listing" class="project-card">
+            <h2>Product Catalog</h2>
+            <div class="filters-and-sort">
+                <div class="filter-group">
+                    <label for="category-filter">Filter by Category:</label>
+                    <select id="category-filter">
+                        <option value="all">All</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="apparel">Apparel</option>
+                        <option value="home">Home Goods</option>
+                    </select>
+                </div>
+                <div class="sort-group">
+                    <label for="sort-by">Sort by:</label>
+                    <select id="sort-by">
+                        <option value="default">Default</option>
+                        <option value="price-asc">Price (Low to High)</option>
+                        <option value="price-desc">Price (High to Low)</option>
+                    </select>
+                </div>
+            </div>
+            <div id="product-list" class="product-grid"></div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Akshara. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="todo.js"></script>
+    <script src="product.js"></script>
+</body>
+</html>
